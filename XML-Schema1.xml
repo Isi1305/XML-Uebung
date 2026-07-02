@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+    <xs:element name="Mitarbeiter">
+        <xs:complexType>
+        <xs:sequence>
+            <xs:element name="mitarbeiterID" type="xs:int"/>
+            <xs:element name="nachname" type="xs:string"/>
+            <xs:element name="vorname" type="xs:string"/>
+            <xs:element name="eintrittsdatum" type="xs:date"/>
+            <xs:element name="gehalt" type="xs:decimal"/>
+            <xs:element name="abteilung" type="xs:string"/>
+            <xs:element name="rolle" type="xs:string"/>
+        </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:simpleType name="Mitarbeiterrolle">
+        <xs:restiction base="xs:string">
+            <xs:enumeration value="Entwickler"/>
+            <xs:enumerstion value="Tester"/>
+            <xs:enumeration value="Projektleiter"/>
+        </xs:restiction>
+    </xs:simpleType>
+
+    <xs:complexType name="Projekt">
+        <xs:sequence>
+            <xs:element name="Projekt" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                    <xs:sequence>
+                        <xs:element name="projektID" type="xs:string"/>
+                        <xs:element name="projektname" type="xs:string"/>
+                    </xs:sequence>
+                </xs:complexType>
+            </xs:element>
+        </xs:sequence>
+    </xs:complexType>
+</xs:schema>
