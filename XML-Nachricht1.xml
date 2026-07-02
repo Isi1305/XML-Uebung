@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <Mitarbeiter>
-    <MitarbeiterID>12345</MitarbeiterID>
+    <MitarbeiterID>String</MitarbeiterID>
     <Nachname>Mustermann</Nachname>
     <Vorname>Max</Vorname>
-    <Eintirttsdatum>2020-01-15</Eintirttdatum>
+    <Eintrittsdatum  >2020-01-15</Eintrittsdatum  >
     <Gehalt>50000</Gehalt>
     <Abteilung>IT</Abteilung>
     <Rolle>Entwickler</Rolle>

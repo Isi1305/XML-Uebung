@@ -3,10 +3,10 @@
     <xs:element name="Mitarbeiter">
         <xs:complexType>
         <xs:sequence>
-            <xs:element name="MitarbeiterID" type="xs:int"/>
+            <xs:element name="MitarbeiterID" type="xs:string"/>
             <xs:element name="Nachname" type="xs:string"/>
             <xs:element name="Vorname" type="xs:string"/>
-            <xs:element name="Eintirttsdatum" type="xs:date"/>
+            <xs:element name="Eintrittsdatum  " type="xs:date"/>
             <xs:element name="Gehalt" type="xs:decimal"/>
             <xs:element name="Abteilung" type="xs:string"/>
             <xs:element name="Rolle" type="Mitarbeiterrolle"/>
@@ -20,7 +20,7 @@
             <xs:enumeration value="Entwickler"/>
             <xs:enumeration value="Tester"/>
             <xs:enumeration value="Projektleiter"/>
-        </xs:restiction>
+        </xs:restriction>
     </xs:simpleType>
 
     <xs:complexType name="Projekt">
