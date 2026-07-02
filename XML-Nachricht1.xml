@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Mitarbeiter>
+    <MitarbeiterID>12345</MitarbeiterID>
+    <Nachname>Mustermann</Nachname>
+    <Vorname>Max</Vorname>
+    <Eintirttsdatum>2020-01-15</Eintirttdatum>
+    <Gehalt>50000</Gehalt>
+    <Abteilung>IT</Abteilung>
+    <Rolle>Entwickler</Rolle>
+
+    <Projekte>
+        <Projekt>
+            <ProjektID>001</ProjektID>
+            <Projektname>Website Redesign</Projektname>
+        </Projekt>
+    </Projekte>
+</Mitarbeiter>
